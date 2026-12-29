@@ -32,7 +32,7 @@
 - 🧠 Solving **DSA in JavaScript** daily
 - 💼 **Open to Full Stack / Frontend / Backend roles & Freelance projects**
 
-> Recruiter? Scroll down — projects, stack aur stats sab ek hi page pe hai.
+> Recruiter? Scroll down — projects, stack, and stats are all on one page.
 
 ---
 
