@@ -2,11 +2,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=220&section=header&text=Mohammad%20Huzaifa&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Next.js%20%E2%80%A2%20NestJS%20%E2%80%A2%20TypeScript&descAlignY=55&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=2563EB&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Next.js+%2B+React+%2B+TypeScript;NestJS+%2B+GraphQL+%2B+Redis;WebSockets+%7C+Background+Jobs+%7C+Rate+Limiting;Docker+%7C+【entity-AWS¦canonical_name=AWS】+%7C+Supabase+%7C+PostgreSQL;Open+to+Work+-+Hire+Me!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=2563EB&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Next.js+%2B+React+%2B+TypeScript;NestJS+%2B+GraphQL+%2B+Redis;WebSockets+%7C+Background+Jobs+%7C+Rate+Limiting;Docker+%7C+AWS+%7C+Supabase+%7C+PostgreSQL;Open+to+Work+-+Hire+Me!&v=1" alt="Typing SVG" />
 
 <br/>
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380" alt="Coding GIF"/>
+<img src="https://i.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380" alt="Coding GIF"/>
 
 <br/><br/>
 
@@ -26,8 +26,8 @@
 
 - 🔭 Building scalable apps with **Next.js, React, NestJS & TypeScript**
 - ⚡ Expert in **Redis Rate Limiting, Caching, WebSockets & Background Jobs**
-- 🗄️ Working with **【entity-MongoDB¦canonical_name=MongoDB】, PostgreSQL, 【entity-Prisma¦canonical_name=Prisma】, Mongoose & Supabase**
-- ☁️ Deploying with **Docker & 【entity-AWS¦canonical_name=AWS】**
+- 🗄️ Working with **MongoDB, PostgreSQL, Prisma, Mongoose & Supabase**
+- ☁️ Deploying with **Docker & AWS**
 - 🎯 Focused on **SEO, Performance & Clean Architecture**
 - 🧠 Solving **DSA in JavaScript** daily
 - 💼 **Open to Full Stack / Frontend / Backend roles & Freelance projects**
@@ -73,7 +73,7 @@
 | **High Performance Systems** | Redis Caching, Rate Limiting |
 | **Background Processing** | BullMQ, Queues, Workers, Cron Jobs |
 | **Database Design** | MongoDB, Mongoose, PostgreSQL, Prisma, Supabase |
-| **Deployment** | Docker, 【entity-AWS¦canonical_name=AWS】, Vercel, Render |
+| **Deployment** | Docker, AWS, Vercel, Render |
 | **SEO Websites** | Next.js SSR/SSG, Metadata, Sitemap |
 
 ---
@@ -82,7 +82,7 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **🏦 Zeno - Digital Banking** | Ledger-based banking, immutable transactions, send money flow | React, Node.js, 【entity-MongoDB¦canonical_name=MongoDB】, Mongoose |
+| **🏦 Zeno - Digital Banking** | Ledger-based banking, immutable transactions, send money flow | React, Node.js, MongoDB, Mongoose |
 | **🔐 Auth System** | JWT, Sessions, OTP Email, Logout-All, Refresh Tokens | Express, MongoDB, Nodemailer |
 | **📝 PostHub** | Posts CRUD, Comments, Search, Filter, Pagination | Prisma, PostgreSQL, Node.js |
 | **🚀 Next.js Auth App** | Google + Credentials Login, OTP, Zod Validation | Next.js, NextAuth, TypeScript, MongoDB |
@@ -93,8 +93,8 @@
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Huzaifa123-ctrl-del&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
-<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Huzaifa123-ctrl-del&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+<img height="180em" src="https://github-stats-extended.vercel.app/api?username=Huzaifa123-ctrl-del&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
+<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Huzaifa123-ctrl-del&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
 
 <br/><br/>
 
@@ -102,7 +102,7 @@
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Huzaifa123-ctrl-del&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Huzaifa123-ctrl-del&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph"/>
 
 </div>
 
@@ -115,10 +115,10 @@
 <a href="https://github.com/Huzaifa123-ctrl-del">
 <img src="https://img.shields.io/badge/GitHub-Huzaifa123--ctrl--del-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://www.linkedin.com/">
+<a href="https://www.linkedin.com/in/your-linkedin-profile">
 <img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:your-email@gmail.com">
+<a href="mailto:your.email@example.com">
 <img src="https://img.shields.io/badge/Email-Hire_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
