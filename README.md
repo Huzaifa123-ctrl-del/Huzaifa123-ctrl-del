@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="480" alt="Coding GIF"/>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380" alt="Coding GIF"/>
 
 <br/><br/>
 
@@ -26,7 +26,7 @@
 
 - 🔭 Building scalable apps with **Next.js, React, NestJS & TypeScript**
 - ⚡ Expert in **Redis Rate Limiting, Caching, WebSockets & Background Jobs**
-- 🗄️ Working with **MongoDB, PostgreSQL, 【entity-Prisma¦canonical_name=Prisma】, Mongoose & Supabase**
+- 🗄️ Working with **【entity-MongoDB¦canonical_name=MongoDB】, PostgreSQL, 【entity-Prisma¦canonical_name=Prisma】, Mongoose & Supabase**
 - ☁️ Deploying with **Docker & 【entity-AWS¦canonical_name=AWS】**
 - 🎯 Focused on **SEO, Performance & Clean Architecture**
 - 🧠 Solving **DSA in JavaScript** daily
@@ -68,11 +68,11 @@
 | :--- | :--- |
 | **Full Stack Web Apps** | Next.js, React, TypeScript, Tailwind CSS |
 | **State Management** | Redux Toolkit, Zustand |
-| **Scalable APIs** | NestJS, Node.js, 【entity-Express¦canonical_name=Express】, GraphQL |
+| **Scalable APIs** | NestJS, Node.js, Express, GraphQL |
 | **Real-Time Apps** | WebSockets, Socket.io, Live Chat, Notifications |
 | **High Performance Systems** | Redis Caching, Rate Limiting |
 | **Background Processing** | BullMQ, Queues, Workers, Cron Jobs |
-| **Database Design** | MongoDB, Mongoose, PostgreSQL, 【entity-Prisma¦canonical_name=Prisma】, Supabase |
+| **Database Design** | MongoDB, Mongoose, PostgreSQL, Prisma, Supabase |
 | **Deployment** | Docker, 【entity-AWS¦canonical_name=AWS】, Vercel, Render |
 | **SEO Websites** | Next.js SSR/SSG, Metadata, Sitemap |
 
@@ -82,9 +82,9 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **🏦 Zeno - Digital Banking** | Ledger-based banking, immutable transactions, send money flow | React, Node.js, MongoDB, Mongoose |
-| **🔐 Auth System** | JWT, Sessions, OTP Email, Logout-All, Refresh Tokens | 【entity-Express¦canonical_name=Express】, MongoDB, Nodemailer |
-| **📝 PostHub** | Posts CRUD, Comments, Search, Filter, Pagination | 【entity-Prisma¦canonical_name=Prisma】, PostgreSQL, Node.js |
+| **🏦 Zeno - Digital Banking** | Ledger-based banking, immutable transactions, send money flow | React, Node.js, 【entity-MongoDB¦canonical_name=MongoDB】, Mongoose |
+| **🔐 Auth System** | JWT, Sessions, OTP Email, Logout-All, Refresh Tokens | Express, MongoDB, Nodemailer |
+| **📝 PostHub** | Posts CRUD, Comments, Search, Filter, Pagination | Prisma, PostgreSQL, Node.js |
 | **🚀 Next.js Auth App** | Google + Credentials Login, OTP, Zod Validation | Next.js, NextAuth, TypeScript, MongoDB |
 
 ---
@@ -93,16 +93,12 @@
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Huzaifa123-ctrl-del&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Huzaifa123-ctrl-del&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Huzaifa123-ctrl-del&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
+<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Huzaifa123-ctrl-del&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
 
 <br/><br/>
 
 <img src="https://streak-stats.demolab.com/?user=Huzaifa123-ctrl-del&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Huzaifa123-ctrl-del&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies"/>
 
 <br/><br/>
 
